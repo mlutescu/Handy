@@ -43,7 +43,7 @@
       "prompt": "Copy the input exactly, character for character. Do not correct, translate, rewrite, normalize, or change spelling, punctuation, capitalization, spacing, or line breaks. Return only the exact input."
     },
     {
-      "enabled": false,
+      "enabled": true,
       "examples": [],
       "id": "filter-cc23e9f6-dc35-420b-8cb6-10bfb56ea4ae",
       "name": "Stil",

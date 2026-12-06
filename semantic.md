@@ -200,3 +200,8 @@ INPUT: În acest exerpt din Copilot detail se observă că a fost apelat tool-ul
 OUTPUT GREȘIT: În acest exerpt din Copilot detail se observă că a fost apelat tool-ul view pe niște fișiere Rost, dar nu văd conținutul fișierelor. Este din cauză că în realitate nu a existat output sau ai luat tu o decizie să nu arăți asemenea fișiere.
 OUTPUT CORECT: În acest exerpt din Copilot detail se observă că a fost apelat tool-ul view pe niște fișiere Rust, dar nu văd conținutul fișierelor. Este din cauză că în realitate nu a existat output sau ai luat tu o decizie să nu arăți asemenea fișiere.
 COMENTARII: Rust e un limbaj de programare, cuvantul fișiere trebuia sa dea sugestia la ce se referă
+
+INPUT: Bine, o să încerc să mă loghez cu Anthropic Sonet. Aș vrea cu contul meu personal, de la mihaidotlutescu@gmail.com.
+OUTPUT GREȘIT: Bine, o să încerc să mă loghez cu Anthropic Sonnet. Aș vrea cu contul meu personal, de la mihaidotlutescu@gmail.com.
+OUTPUT CORECT: Bine, o să încerc să mă loghez cu Anthropic Sonnet. Aș vrea cu contul meu personal, de la mihai.lutescu@gmail.com.
+COMENTARII:

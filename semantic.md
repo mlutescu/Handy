@@ -210,3 +210,8 @@ INPUT: în continuare. În continuare, văd că nu se respectă principiile slab
 OUTPUT GREȘIT: în continuare. Văd că nu se respectă principiile slab, funcțiile sunt create, amestecate cu nivele diferite de abstracție. Văd că nu se reflectă, parcă nu se prea respectă nici principiul top-down, adică sunt definite întâi funcții mai low-level și apoi funcții mai high-level. M-am uitat la codul interlui și la fișierele Elisp.
 OUTPUT CORECT: în continuare, văd că nu se respectă principiile slab, funcțiile sunt create, amestecate cu nivele diferite de abstracție. Văd că nu se reflectă, parcă nu se prea respectă nici principiul top-down, adică sunt definite întâi funcții mai low-level și apoi funcții mai high-level. M-am uitat la codul interlui și la fișierele Elisp.
 COMENTARII:
+
+INPUT: văd că insiști pe citirea fișierelor brief.MD. Nu ar trebui să faci asta, nu prea sunt mulțumită către acele fișiere și aș vrea să nu te bazezi pe ele.
+OUTPUT GREȘIT: văd că insiști pe citirea fișierelor brief.MD. Nu ar trebui să faci asta, nu prea sunt mulțumită către acele fișiere și aș vrea să nu te bazezi pe ele.
+OUTPUT CORECT: văd că insiști pe citirea fișierelor brief.md. Nu ar trebui să faci asta, nu prea sunt mulțumită către acele fișiere și aș vrea să nu te bazezi pe ele.
+COMENTARII:

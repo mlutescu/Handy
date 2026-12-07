@@ -205,3 +205,8 @@ INPUT: Bine, o să încerc să mă loghez cu Anthropic Sonet. Aș vrea cu contul
 OUTPUT GREȘIT: Bine, o să încerc să mă loghez cu Anthropic Sonnet. Aș vrea cu contul meu personal, de la mihaidotlutescu@gmail.com.
 OUTPUT CORECT: Bine, o să încerc să mă loghez cu Anthropic Sonnet. Aș vrea cu contul meu personal, de la mihai.lutescu@gmail.com.
 COMENTARII:
+
+INPUT: în continuare. În continuare, văd că nu se respectă principiile slab, funcțiile sunt create, amestecate cu nivele diferite de abstracție. Văd că nu se reflectă, parcă nu se prea respectă nici principiul top down, adică sunt definite întâi funcții mai low level și apoi funcții mai high level. M-am uitat la codul interlui și la fișierele Elisp.
+OUTPUT GREȘIT: în continuare. Văd că nu se respectă principiile slab, funcțiile sunt create, amestecate cu nivele diferite de abstracție. Văd că nu se reflectă, parcă nu se prea respectă nici principiul top-down, adică sunt definite întâi funcții mai low-level și apoi funcții mai high-level. M-am uitat la codul interlui și la fișierele Elisp.
+OUTPUT CORECT: în continuare, văd că nu se respectă principiile slab, funcțiile sunt create, amestecate cu nivele diferite de abstracție. Văd că nu se reflectă, parcă nu se prea respectă nici principiul top-down, adică sunt definite întâi funcții mai low-level și apoi funcții mai high-level. M-am uitat la codul interlui și la fișierele Elisp.
+COMENTARII:

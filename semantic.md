@@ -215,3 +215,8 @@ INPUT: văd că insiști pe citirea fișierelor brief.MD. Nu ar trebui să faci 
 OUTPUT GREȘIT: văd că insiști pe citirea fișierelor brief.MD. Nu ar trebui să faci asta, nu prea sunt mulțumită către acele fișiere și aș vrea să nu te bazezi pe ele.
 OUTPUT CORECT: văd că insiști pe citirea fișierelor brief.md. Nu ar trebui să faci asta, nu prea sunt mulțumită către acele fișiere și aș vrea să nu te bazezi pe ele.
 COMENTARII:
+
+INPUT: măi, m-am logat de câteva ori în slack și de fiecare dată a funcționat cum trebuie. Probabil că în cash sunt mai multe valori, una expirată și altele neexpirat și tu o selectezi mereu pe aia expirată.
+OUTPUT GREȘIT: măi, m-am logat de câteva ori în slack și de fiecare dată a funcționat cum trebuie. Probabil că în cash sunt mai multe valori, una expirată și altele neexpirat și tu o selectezi mereu pe aia expirată.
+OUTPUT CORECT: măi, m-am logat de câteva ori în slack și de fiecare dată a funcționat cum trebuie. Probabil că în cache sunt mai multe valori, una expirată și altele neexpirat și tu o selectezi mereu pe aia expirată.
+COMENTARII: ar trebui sa te prind dupa apropierea fonetica

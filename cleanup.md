@@ -98,3 +98,8 @@ INPUT: Sper că nu doar ai tras concluzia că trebuie, trebuia să-l încarci î
 OUTPUT GREȘIT: Sper că nu doar ai tras concluzia că trebuie, trebuia să-l încarci în Anki și că te-ai și apucat să-l încarci, da?
 OUTPUT CORECT: Sper că nu doar ai tras concluzia că trebuia să-l încarci în Anki și că te-ai și apucat să-l încarci, da?
 COMENTARII:
+
+INPUT: Când apăs pe Ctrl G, mi se deschide stiva asta de, de babbing. Cred că a rămas așa dintr-o sesiune de babbing sau nu știu de ce, aș vrea să nu mi se mai deschidă stiva.
+OUTPUT GREȘIT: Când apăs pe Ctrl G, mi se deschide stiva asta de babbing. Cred că a rămas așa dintr-o sesiune de babbing sau nu știu de ce, aș vrea să nu mi se mai deschidă stiva.
+OUTPUT CORECT: Când apăs pe Ctrl G, mi se deschide stiva asta de debugging. Cred că a rămas așa dintr-o sesiune de babbing sau nu știu de ce, aș vrea să nu mi se mai deschidă stiva.
+COMENTARII:

@@ -225,3 +225,8 @@ INPUT: vezi că desincronizarea pare mai profundă, adică și task-ul curent nu
 OUTPUT GREȘIT: vezi că desincronizarea pare mai profundă, adică și task-ul curent nu s-a mai sincronizat deloc și fereastra copilot detail nu s-a sincronizat, nu a pornit cea curentă și așa mai departe. practică a fost complet blocată toată interfața EMAX.
 OUTPUT CORECT: vezi că desincronizarea pare mai profundă, adică și task-ul curent nu s-a mai sincronizat deloc și fereastra copilot detail nu s-a sincronizat, nu a pornit cea curentă și așa mai departe. practică a fost complet blocată toată interfața Emacs.
 COMENTARII:
+
+INPUT: Când apăs pe Ctrl G, mi se deschide stiva asta de, de debugging. Cred că a rămas așa dintr-o sesiune de babbing sau nu știu de ce, aș vrea să nu mi se mai deschidă stiva.
+OUTPUT GREȘIT: Când apăs pe Ctrl G, mi se deschide stiva asta de, de debugging. Cred că a rămas așa dintr-o sesiune de babbing sau nu știu de ce, aș vrea să nu mi se mai deschidă stiva.
+OUTPUT CORECT: Când apăs pe Ctrl G, mi se deschide stiva asta de, de debugging. Cred că a rămas așa dintr-o sesiune debuging sau nu știu de ce, aș vrea să nu mi se mai deschidă stiva.
+COMENTARII:

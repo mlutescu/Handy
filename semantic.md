@@ -220,3 +220,8 @@ INPUT: măi, m-am logat de câteva ori în slack și de fiecare dată a funcțio
 OUTPUT GREȘIT: măi, m-am logat de câteva ori în slack și de fiecare dată a funcționat cum trebuie. Probabil că în cash sunt mai multe valori, una expirată și altele neexpirat și tu o selectezi mereu pe aia expirată.
 OUTPUT CORECT: măi, m-am logat de câteva ori în slack și de fiecare dată a funcționat cum trebuie. Probabil că în cache sunt mai multe valori, una expirată și altele neexpirat și tu o selectezi mereu pe aia expirată.
 COMENTARII: ar trebui sa te prind dupa apropierea fonetica
+
+INPUT: vezi că desincronizarea pare mai profundă, adică și task-ul curent nu s-a mai sincronizat deloc și fereastra copilot detail nu s-a sincronizat, nu a pornit cea curentă și așa mai departe. practică a fost complet blocată toată interfața EMAX.
+OUTPUT GREȘIT: vezi că desincronizarea pare mai profundă, adică și task-ul curent nu s-a mai sincronizat deloc și fereastra copilot detail nu s-a sincronizat, nu a pornit cea curentă și așa mai departe. practică a fost complet blocată toată interfața EMAX.
+OUTPUT CORECT: vezi că desincronizarea pare mai profundă, adică și task-ul curent nu s-a mai sincronizat deloc și fereastra copilot detail nu s-a sincronizat, nu a pornit cea curentă și așa mai departe. practică a fost complet blocată toată interfața Emacs.
+COMENTARII:

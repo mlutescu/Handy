@@ -103,3 +103,8 @@ INPUT: Când apăs pe Ctrl G, mi se deschide stiva asta de, de babbing. Cred că
 OUTPUT GREȘIT: Când apăs pe Ctrl G, mi se deschide stiva asta de babbing. Cred că a rămas așa dintr-o sesiune de babbing sau nu știu de ce, aș vrea să nu mi se mai deschidă stiva.
 OUTPUT CORECT: Când apăs pe Ctrl G, mi se deschide stiva asta de debugging. Cred că a rămas așa dintr-o sesiune de babbing sau nu știu de ce, aș vrea să nu mi se mai deschidă stiva.
 COMENTARII:
+
+INPUT: acuma modul acesta copilot session merge în orice fișier org? Aș vrea să-mi împart acest fișier, să scot tichete, tichetele într-un fișier separat, numit tichete pân- punct org. aflat în directorul tilda slash org.
+OUTPUT GREȘIT: acuma modul acesta copilot session merge în orice fișier org? Aș vrea să-mi împart acest fișier, să scot tichete, tichetele într-un fișier separat, numit tichete.org. aflat în directorul tilda/org.
+OUTPUT CORECT: acuma modul acesta copilot session merge în orice fișier org? Aș vrea să-mi împart acest fișier, să scot tichete, tichetele într-un fișier separat, numit tichete.org. aflat în directorul ~/org.
+COMENTARII:

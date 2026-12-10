@@ -250,3 +250,8 @@ INPUT: 1. Punct. Creează cele două subtaskuri cu textele de mai sus și subhea
 OUTPUT GREȘIT: 1. Punct. Creează cele două subtaskuri cu textele de mai sus și subheading-urile în tichete.org, nu în copilotstation.org. 2. Nu este importantă ștergerea atașamentelor, Gyra. 3. De ce să-i răspunzi? de la Andrei. El a făcut propunerea cu IDops?
 OUTPUT CORECT: 1. Punct. Creează cele două subtaskuri cu textele de mai sus și subheading-urile în tichete.org, nu în copilotstation.org. 2. Nu este importantă ștergerea atașamentelor, Jira. 3. De ce să-i răspunzi? de la Andrei. El a făcut propunerea cu IDops?
 COMENTARII:
+
+INPUT: de ce Dumnezeu îmi cer mereu aprobarea să comentezi pe gyra când eu însumi ți-am cerut să postez acele comentarii pe gyra?
+OUTPUT GREȘIT: de ce Dumnezeu îmi cer mereu aprobarea să comentezi pe gyra când eu însumi ți-am cerut să postez acele comentarii pe gyra?
+OUTPUT CORECT: de ce Dumnezeu îmi cer mereu aprobarea să comentezi pe Jira când eu însumi ți-am cerut să postezi acele comentarii pe Jira?
+COMENTARII:

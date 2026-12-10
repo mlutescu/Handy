@@ -235,3 +235,8 @@ INPUT: vreau și o comandă cu care să faci. atât la tab-ul de herder, cât ș
 OUTPUT GREȘIT: vreau și o comandă cu care să faci. atât la tab-ul de header, cât și la numele sesiunii. Cred că au mai fost niște cereri ca să avem numele sesiunii și al tab-ului header mai scurt și menținut într-o proprietate, în lista de proprietăți a listei curente. Deocamdată văd că nu este folosit în sesiunea curentă. Posibil ca să nu fie actualizat proprietățile retroactiv când a fost implementată.
 OUTPUT CORECT: vreau și o comandă cu care să faci. atât la tab-ul de herdr, cât și la numele sesiunii. Cred că au mai fost niște cereri ca să avem numele sesiunii și al tab-ului header mai scurt și menținut într-o proprietate, în lista de proprietăți a listei curente. Deocamdată văd că nu este folosit în sesiunea curentă. Posibil ca să nu fie actualizat proprietățile retroactiv când a fost implementată.
 COMENTARII: herdr e un tool bine cunoscut, iar tabul de header nu are sens, dar tabul de herdr are
+
+INPUT: Cred că după ce am făcut revert la buffer, s-a pierdut copilot underscore name.
+OUTPUT GREȘIT: Cred că după ce am făcut revert la buffer, s-a pierdut copilot underscore name.
+OUTPUT CORECT: Cred că după ce am făcut revert la buffer, s-a pierdut copilot_name.
+COMENTARII:
